@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>💖</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff4d6d, #6a5acd);
+  color: white;
+  text-align: center;
+}
+
+.page {
+  display: none;
+  width: 80%;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Buttons */
+button {
+  margin-top: 20px;
+  padding: 14px 22px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.continue { background: navy ; color: white; }
+.yes { background: #00c853; color: white; }
+.no { background: #ff1744; color: white; position: relative; }
+
+/* Images */
+img {
+  width: 220px;
+  border-radius: 15px;
+  margin-top: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Bars */
+.bar {
+  width: 100%;
+  height: 25px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px 0 25px;
+}
+
+.fill {
+  height: 100%;
+  width: 0%;
+  background: #00e676;
+  transition: 2s;
+}
+
+/* Hearts */
+.heart {
+  position: absolute;
+  font-size: 24px;
+  animation: floatUp 1.5s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-300px) scale(1.5); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+  <h2>Hello 💖</h2>
+
+  <p>
+    hope you're doing well.<br><br>
+    it's a 'small' website that took me over 50 hours of work... just for you 💖
+  </p>
+
+  <p>🌹</p>
+
+  <button class="continue" onclick="go(2)">Continue</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+  <h2>I was a little bit shy…</h2>
+
+  <p>
+    to tell you this…<br>
+    I have a lot to say that I don’t really want to say out loud…
+    it will soon be four months since we started talking on instagram. And ohh my god how life is. I did everything I could to not join that high school, even after convincing my parents.but god didn't want to. and i'm so grateful for this. I met the best person I've ever met. I wanted to surprise you.I knowhow hard adult life can be, especially for someone with a job like yours. I wanted this surprise to be original, so I decided to create this website. I'm taking the opportunity to tell you things I could never say out loud. We've talked about this several times. I know. I've thought about it a lot and yes... you're right, you're right about the diffculties, the fact that the age difference creates an imbalance in our relationship, and that we're at different stages of life I know. you're absolutely right, but I don't know .... honestly, when i think about, you're a thousand times right. I wish I could argue, but i couldn't find any arguments, except for my mad love for you. so i just wanted to tell you something: let's be stupid and accept me ❤️ 
+  </p>
+
+  <button class="continue" onclick="go(3)">Continue</button>
+</div>
+
+<!-- PAGE 3 -->
+ <div id="page3" class="page">
+
+  <h1>🔍 Background Check</h1>
+
+  <p>
+    Before making your decision...
+    <br><br>
+    I think you should know a few things about him.
+  </p>
+
+  <div class="checklist">
+    <p>✅ Will send you random memes at 2am</p>
+    <p>✅ Professional yapper</p>
+    <p>✅ Can spend 3 hours talking about cars</p>
+    <p>✅ Thinks you're cute</p>
+    <p>✅ Thinks you're really cute</p>
+    <p>✅ Might be slightly obsessed with your smile</p>
+  </div>
+
+  <button onclick="go(4)">
+    Continue the investigation 🔍
+  </button>
+
+</div>
+
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+
+  <h1>📄 Terms and Conditions</h1>
+
+  <p>
+    Please read carefully before proceeding.
+  </p>
+
+  <div class="contract">
+
+    <p>• Unlimited bad jokes</p>
+
+    <p>• Random compliments</p>
+
+    <p>• Free customer support 24/7</p>
+
+    <p>• Can randomly start talking about cars</p>
+
+    <p>• May send memes without warning</p>
+
+    <p>• May become jealous of your cat when it gets more attention than me</p>
+
+    <p>• Professional overthinker</p>
+
+  </div>
+
+  <p class="small-text">
+    By clicking "I Accept", you agree to these terms.
+  </p>
+
+  <button onclick="go(5)">
+    I Accept 📄
+  </button>
+
+</div>
+<!-- PAGE 5 -->
+<div id="page5" class="page">
+  <h2>So… 💖</h2>
+
+  <p>Would you be the girlfriend of this lil boy ?</p>
+    <h6>try refusing to see what happens</h6>
+  <!-- 🔥 IMAGE ENFANT (TU LA REMPLACES ICI) -->
+  <img src="YOUR_CHILDHOOD_PHOTO.jpg" alt="me as a kid">
+
+  <br>
+
+  <button class="yes" onclick="go(6)">Yes 💖</button>
+  <button class="no" id="noBtn" onmouseover="runAway()">No</button>
+</div>
+
+<!-- PAGE 6 -->
+ <div id="page6" class="page">
+  <h2>💖</h2>
+
+  <!-- 🔥 IMAGE ACTUELLE (TU LA REMPLACES ICI) -->
+  <img src="YOUR_CURRENT_PHOTO.jpg" alt="me now">
+
+  <p style="margin-top:20px;">
+    You make him the happiest lil boy in the world 💖<br><br>
+
+    He promises you to always make you smile,<br>
+    to take care of you,<br>
+    and to do his best to make you happy every single day.
+  </p>
+
+  <p style="margin-top:25px;">
+    If you have something to say… tell me on Instagram 💬
+  </p>
+</div>
+
+<script>
+function go(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById("page" + page).classList.add("active");
+
+  if (page === 4) startBars();
+  if (page === 6) heartExplosion();
+}
+
+/* NO button runs away */
+function runAway() {
+  const btn = document.getElementById("noBtn");
+  btn.style.position = "absolute";
+  btn.style.left = Math.random() * 80 + "%";
+  btn.style.top = Math.random() * 70 + "%";
+}
+
+/* Love bars */
+function startBars() {
+  setTimeout(() => {
+    document.getElementById("love1").style.width = "100%";
+    document.getElementById("love2").style.width = "100%";
+  }, 500);
+}
+
+/* Hearts explosion */
+function heartExplosion() {
+  const emojis = ["❤️","💋","😍","🥰"];
+
+  for (let i = 0; i < 50; i++) {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.top = window.innerHeight + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 1500);
+  }
+}
+</script>
+</body>
+</html>
